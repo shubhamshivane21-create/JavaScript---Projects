@@ -30,8 +30,10 @@ const winPatterns = [
 const resetGame = () => {
   turnO = true;
   count = 0;
+  
   enableBoxes();
   msgContainer.classList.add("hide");
+  
 };
 
 
@@ -86,6 +88,7 @@ const showWinner = (winner) => {
     let winningPlayer = winner === "O" ? "Player 1" : "Player 2";
 
     msg.innerText = `🎉 Congratulations! ${winningPlayer} is the Winner! 🏆`;
+  
     msgContainer.classList.remove("hide");
     disableBoxes();
 };
@@ -94,6 +97,7 @@ const showWinner = (winner) => {
 
 const checkWinner = () => {
   for (let pattern of winPatterns) {
+    
     let pos1Val = boxes[pattern[0]].innerText;
     let pos2Val = boxes[pattern[1]].innerText;
     let pos3Val = boxes[pattern[2]].innerText;
