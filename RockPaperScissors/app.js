@@ -151,3 +151,10 @@ choices.forEach((choice) => {
 
 
 
+// Development checks
+console.log("✅ Rock Paper Scissors JavaScript loaded successfully!");
+console.log("Game buttons detected:", choices.length);
+console.log("User score element:", userScorePara ? "Connected" : "Not found");
+console.log("Computer score element:", compScorePara ? "Connected" : "Not found");
+console.log("Result message element:", msg ? "Connected" : "Not found");
+
