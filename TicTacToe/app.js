@@ -129,4 +129,8 @@ resetBtn.addEventListener("click", resetGame);
 
 
 
+// Development checks
+console.log("✅ Tic Tac Toe JavaScript loaded successfully!");
+console.log("Board cells detected:", boxes.length);
+console.log("Winning patterns configured:", winPatterns.length);
 
