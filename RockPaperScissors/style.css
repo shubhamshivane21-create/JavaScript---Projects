@@ -23,7 +23,6 @@ h1 {
     border-radius: 1rem;
     padding: 0.4rem;
 }
-
 .choice {
     height: 165px;
     width: 165px;
@@ -45,7 +44,6 @@ img {
     border-radius: 50%;
     transition: all 0.2s ease-in-out;
 }
-
 .choice:hover img {
     box-shadow: 0 0 15px #00D9FF, 0 0 30px #8B5CF6, 0 0 45px rgba(139, 92, 246, 0.6);
     transform: scale(1.04);
@@ -57,7 +55,6 @@ img {
     gap: 10rem;
     margin-top: 5rem;
 }
-
 .score-board {
     display: flex;
     justify-content: center;
@@ -74,13 +71,11 @@ img {
     border: 1px solid rgba(255, 255, 255, 0.5);
     box-shadow: 0 8px 30px rgba(70, 40, 120, 0.15);
 }
-
 #user-score, #comp-score {
     font-size: 4rem;
     color: #6539A6;
     font-weight: bold;
 }
-
 .msg-container {
     margin-top: 0rem;
 }
