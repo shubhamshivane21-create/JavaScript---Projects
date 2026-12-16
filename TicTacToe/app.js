@@ -11,8 +11,9 @@ let gameHistory = document.querySelector("#game-history");
 let turnO = true; //playerX, playerO
 let count = 0; //To Track Draw
 
-// Tic Tac Toe Game Logic
 
+
+// Tic Tac Toe Game Logic
 
 const winPatterns = [
   [0, 1, 2],
@@ -25,12 +26,14 @@ const winPatterns = [
   [6, 7, 8],
 ];
 
+
 const resetGame = () => {
   turnO = true;
   count = 0;
   enableBoxes();
   msgContainer.classList.add("hide");
 };
+
 
 boxes.forEach((box) => {
   box.addEventListener("click", () => {
@@ -54,6 +57,8 @@ boxes.forEach((box) => {
   });
 });
 
+
+
 const gameDraw = () => {
   msg.innerText = `Game was a Draw.`;
   msgContainer.classList.remove("hide");
@@ -66,6 +71,8 @@ const disableBoxes = () => {
   }
 };
 
+
+
 const enableBoxes = () => {
   for (let box of boxes) {
     box.disabled = false;
@@ -74,6 +81,7 @@ const enableBoxes = () => {
   }
 };
 
+
 const showWinner = (winner) => {
     let winningPlayer = winner === "O" ? "Player 1" : "Player 2";
 
@@ -81,6 +89,8 @@ const showWinner = (winner) => {
     msgContainer.classList.remove("hide");
     disableBoxes();
 };
+
+
 
 const checkWinner = () => {
   for (let pattern of winPatterns) {
@@ -108,5 +118,11 @@ historyBtn.addEventListener("click", () => {
 
 newGameBtn.addEventListener("click", resetGame);
 resetBtn.addEventListener("click", resetGame);
+
+
+
+
+
+
 
 
