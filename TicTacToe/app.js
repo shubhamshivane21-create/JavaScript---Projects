@@ -1,13 +1,18 @@
 let boxes = document.querySelectorAll(".box");
 let resetBtn = document.querySelector("#reset-btn");
+
 let newGameBtn = document.querySelector("#new-game");
 let msgContainer = document.querySelector(".msg-container");
 let msg = document.querySelector("#msg");
+
 let historyBtn = document.querySelector("#history-btn");
 let gameHistory = document.querySelector("#game-history");
 
 let turnO = true; //playerX, playerO
 let count = 0; //To Track Draw
+
+// Tic Tac Toe Game Logic
+
 
 const winPatterns = [
   [0, 1, 2],
@@ -92,6 +97,7 @@ const checkWinner = () => {
   }
 };
 
+
 historyBtn.addEventListener("click", () => {
     gameHistory.scrollIntoView({
         behavior: "smooth",
@@ -99,5 +105,8 @@ historyBtn.addEventListener("click", () => {
     });
 });
 
+
 newGameBtn.addEventListener("click", resetGame);
 resetBtn.addEventListener("click", resetGame);
+
+
