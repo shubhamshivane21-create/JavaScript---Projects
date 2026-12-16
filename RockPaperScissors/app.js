@@ -13,11 +13,13 @@ const genCompChoice = () => {
     return options[randomIdx];
 };
 
+
 const drawGame = () => {
     msg.innerText = "🤝 It's a Tie!";
     msg.style.background = "rgba(255, 255, 255, 0.5)";
     msg.style.color = "#30204F";
 };
+
 
 const showWinner = (userWin, userChoice, compChoice) => {
     if (userWin) {
@@ -38,6 +40,7 @@ const showWinner = (userWin, userChoice, compChoice) => {
     }
 };
 
+
 const playGame = (userChoice) => {
     const compChoice = genCompChoice();
 
@@ -54,9 +57,11 @@ const playGame = (userChoice) => {
             userWin = compChoice === "rock" ? false : true;
         }
 
+        
         showWinner(userWin, userChoice, compChoice);
     }
 };
+
 
 choices.forEach((choice) => {
     choice.addEventListener("click", () => {
