@@ -2,6 +2,10 @@
 
 A simple and responsive Currency Converter built using **HTML, CSS and Vanilla JavaScript**. It fetches exchange-rate data from an external API and converts an entered amount between selected currencies.
 
+## Live Demo
+
+[Open Currency Converter](https://currency-converter-kskb.onrender.com/)
+
 ## Features
 
 - Convert an amount between supported currencies.
